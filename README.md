@@ -6,4 +6,4 @@ For this lab we recreated the Diabetes Deep Learning example given to us in clas
 Deep Learning Datasets:
 
 - https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
--
+- https://archive.ics.uci.edu/dataset/372/htru2
